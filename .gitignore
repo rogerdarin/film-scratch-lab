@@ -1,0 +1,27 @@
+# Builds, temporary runs and media
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.scratch-*/
+.target-*/
+demo-output*/
+build/
+experiment
+target
+scratch
+*.o
+*.dSYM/
+*.mkv
+*.mov
+*.mp4
+*.avi
+*.webm
+*.raw
+*.yuv
+*.wav
+*.f32
+*.csv
+*.pyz
+*.zip
+private/

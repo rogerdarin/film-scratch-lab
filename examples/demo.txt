@@ -1,0 +1,5 @@
+# Demonstrate the rule format with the generated 84-frame clip.
+# Keep the first ten frames and specify the next ten positions manually.
+# After that, allow the program to choose.
+skip   00:00.00 00:00.40
+repair 00:00.40 00:00.80 220

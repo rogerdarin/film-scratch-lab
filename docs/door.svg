@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="422" viewBox="0 0 1380 422">
+<title>Two decisions in the same shot</title>
+<desc>Of 134 frames eligible for thin line treatment, 101 were also protected from the automatic pass. That brought back detail on the door in 75 frames across six runs.</desc>
+<rect width="1380" height="422" fill="#faf7ef"/>
+<g font-family="Arial,DejaVu Sans,sans-serif" fill="#152729">
+<text x="44" y="60" font-family="Georgia,DejaVu Serif,serif" font-size="41">One shot, two decisions</text>
+<text x="1338" y="57" text-anchor="end" font-size="22">134 frames   /   5.36 seconds</text>
+<path d="M44 87H1338" stroke="#c8c0ad" />
+<rect x="610" y="119" height="190" width="707" fill="#f0e2ce"/>
+<text x="964" y="147" text-anchor="middle" font-size="21" fill="#953e1a">Automatic repairs disabled for 101 frames</text>
+<text x="44" y="195" font-size="25">Scratch near column 58</text>
+<text x="44" y="262" font-size="25">Detail on the door</text>
+<rect x="400" y="169" width="938" height="35" fill="#206364"/>
+<text x="869" y="194" font-size="20" fill="white" text-anchor="middle">Narrow repair allowed throughout</text>
+<rect x="400" y="236" width="938" height="35" fill="#deddd6"/>
+<rect x="610" y="236" width="7" height="35" fill="#a24c21"/>
+<rect x="652" y="236" width="161" height="35" fill="#a24c21"/>
+<rect x="848" y="236" width="119" height="35" fill="#a24c21"/>
+<rect x="988" y="236" width="91" height="35" fill="#a24c21"/>
+<rect x="1107" y="236" width="133" height="35" fill="#a24c21"/>
+<rect x="1303" y="236" width="14" height="35" fill="#a24c21"/>
+<path d="M400 282V297M400 290H1338M1338 282V297M610 282V298M1317 282V298" fill="none" stroke="#152729" stroke-width="1.5"/>
+<text x="400" y="330" font-size="22">29:09.72</text>
+<text x="610" y="330" font-size="22" text-anchor="middle">29:10.92</text>
+<text x="1338" y="330" font-size="22" text-anchor="end">29:15.08</text>
+<rect x="44" y="369" width="24" height="20" fill="#a24c21"/>
+<text x="83" y="387" font-size="22">The six orange runs mark 75 frames where the restorer put the original detail back.</text>
+</g></svg>
